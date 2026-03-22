@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">noti.log</string>
+    <string name="settings_icon_description">Settings</string>
+    <string name="project_info_title">Project Info</string>
+    <string name="project_info">
+        From a security x &amp; abuse analysis project (notification analysis).
+        This part of the project has been open sourced. More information see the
+        source: github.com/tikot/notilog
+    </string>
+    <string name="allowed_notification">Allowed Notification</string>
+    <string name="no_notification_access">No Notification access</string>
+    <string name="enabled_post_notifications_permission">
+        Enabled post notifications permission.
+    </string>
+    <string name="turn_off">Turn Off</string>
+    <string name="turn_on">Turn On</string>
+    <string name="notifications_count">Notifications: %1$d</string>
+    <string name="info_icon_description">Credit to</string>
+    <string name="dismiss">Dismiss</string>
+
+    <string name="back">Back</string>
+    <string name="app_icon_description">App Icon</string>
+
+    <string name="excluded_apps_title">Excluded Apps</string>
+    <string name="excluded_apps_description">
+        Notifications from these apps will not be saved.
+    </string>
+    <string name="package_name_label">Package Name</string>
+    <string name="add">Add</string>
+    <string name="currently_excluded_title">Currently Excluded</string>
+    <string name="remove">Remove</string>
+
+    <string name="history_title">History</string>
+    <string name="delete_history">Delete History</string>
+    <string name="last_24_hours">Last 24 hours</string>
+    <string name="last_week">Last week</string>
+    <string name="last_30_days">Last 30 days</string>
+    <string name="n_a">N/A</string>
+    <string name="total_notifications">Total Notifications: %1$d</string>
+    <string name="last_notification">Last: %1$s</string>
+    <string name="save_notification_history">Save notification history</string>
+    <string name="currently_disabled_for_this_app">Currently disabled for this app</string>
+    <string name="currently_enabled_for_this_app">Currently enabled for this app</string>
+    <string name="toggle_save_notification_history">Toggle save notification history</string>
+    <string name="large_icon_description">Large Icon</string>
+    <string name="show_less">Show less</string>
+    <string name="show_more">Show more</string>
+    <string name="notification_picture_description">Notification Picture</string>
+    <string name="reason_label">Reason: %1$s</string>
+    <string name="unknown">Unknown</string>
+</resources>
